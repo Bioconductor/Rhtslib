@@ -26,6 +26,6 @@ Authors@R: c(
 	person("Jeroen", "Ooms", role="ctb"))
 Imports: tools
 Suggests: knitr, rmarkdown, BiocStyle
-SystemRequirements: libbz2 & liblzma & libcurl (with header files), GNU make
+SystemRequirements: libbz2 & liblzma & libcurl & zlib (with header files), GNU make
 StagedInstall: no
 VignetteBuilder: knitr
